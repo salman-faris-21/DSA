@@ -132,6 +132,10 @@
       "submission_id": "2201207218",
       "timestamp": 1795344347
     },
+    "minimum-path-sum::java": {
+      "submission_id": "2208807157",
+      "timestamp": 1796318345
+    },
     "next-greater-element-i::cpp": {
       "submission_id": "2088711423",
       "timestamp": 1785495679
@@ -216,6 +220,10 @@
       "submission_id": "2088881094",
       "timestamp": 1785506761
     },
+    "triangle::java": {
+      "submission_id": "2208794242",
+      "timestamp": 1796317347
+    },
     "two-sum-ii-input-array-is-sorted::cpp": {
       "submission_id": "2159503869",
       "timestamp": 1790878125
@@ -223,6 +231,10 @@
     "two-sum::cpp": {
       "submission_id": "2150115920",
       "timestamp": 1790101472
+    },
+    "unique-paths-ii::java": {
+      "submission_id": "2208818757",
+      "timestamp": 1796319252
     },
     "valid-anagram::cpp": {
       "submission_id": "2160051553",
