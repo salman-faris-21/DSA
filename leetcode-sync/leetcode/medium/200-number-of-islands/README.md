@@ -2,7 +2,7 @@
 
 - **Difficulty:** Medium
 - **LeetCode Problem:** [https://leetcode.com/problems/number-of-islands/](https://leetcode.com/problems/number-of-islands/)
-- **Language:** cpp
+- **Language:** java
 
 ## Description
 See the problem statement on LeetCode (link above) — not reproduced here for copyright reasons.

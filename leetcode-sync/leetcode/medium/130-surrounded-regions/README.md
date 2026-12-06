@@ -2,7 +2,7 @@
 
 - **Difficulty:** Medium
 - **LeetCode Problem:** [https://leetcode.com/problems/surrounded-regions/](https://leetcode.com/problems/surrounded-regions/)
-- **Language:** cpp
+- **Language:** java
 
 ## Description
 See the problem statement on LeetCode (link above) — not reproduced here for copyright reasons.
