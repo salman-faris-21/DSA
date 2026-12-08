@@ -13,11 +13,11 @@ put together.
 <!-- LEETCODE_STATS_START -->
 ## LeetCode Progress
 
-**Solved:** 109
+**Solved:** 110
 
 | Easy | Medium | Hard |
 |------|--------|------|
-| 39 | 64 | 6 |
+| 39 | 64 | 7 |
 
 **Acceptance Rate:** 100.0%
 
@@ -25,6 +25,7 @@ put together.
 
 | # | Problem | Difficulty | Language |
 |---|---------|------------|----------|
+| 127 | [Word Ladder](https://leetcode.com/problems/word-ladder/) | Hard | java |
 | 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | java |
 | 130 | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | Medium | java |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | java |
@@ -34,7 +35,6 @@ put together.
 | 120 | [Triangle](https://leetcode.com/problems/triangle/) | Medium | java |
 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | java |
 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/) | Medium | java |
-| 173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | java |
 
 _Last updated automatically by [leetcode-sync](.github/workflows/leetcode-sync.yml)._
 <!-- LEETCODE_STATS_END -->
